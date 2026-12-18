@@ -1,0 +1,18 @@
+# Large bioinformatics objects
+*.qs2
+*.qs
+*.rds
+*.h5
+*.h5seurat
+*.tsv.gz
+bpcells/
+
+# Local config & generated tables
+config.R
+*.csv
+
+# RStudio & OS files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
